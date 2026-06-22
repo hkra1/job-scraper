@@ -1,6 +1,5 @@
 fastapi
 uvicorn
-pydantic
-jobspy
-playwright
+python-jobspy
 pandas
+playwright

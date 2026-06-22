@@ -1,5 +1,6 @@
 # Job Scraper
 
-Scrapes jobs from boards and career pages, outputs structured table.
+Scrapes jobs and outputs professional tables.
 
-Use JobSpy + Playwright for reliability.
+## Endpoints
+POST /scrape → Markdown/JSON table
