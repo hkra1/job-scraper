@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+jobspy
+playwright
+pandas
